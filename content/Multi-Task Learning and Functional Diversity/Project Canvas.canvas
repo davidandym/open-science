@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"12f8118a3cab4a9d","x":-335,"y":-200,"width":250,"height":60,"type":"text","text":"Test"},
+		{"id":"544c076b26348682","x":-229,"y":40,"width":250,"height":60,"type":"text","text":"Test"}
+	],
+	"edges":[
+		{"id":"ec32b2d7df6d28db","fromNode":"12f8118a3cab4a9d","fromSide":"bottom","toNode":"544c076b26348682","toSide":"top"}
+	]
+}

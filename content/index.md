@@ -17,3 +17,4 @@ If you find some of this work interesting, or you have thoughts, please reach ou
 ### Other
 ---
 
+- [[A bit about my Research Process]]
