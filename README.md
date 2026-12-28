@@ -4,10 +4,14 @@ Research projects, in progress, in public. Built with [Quartz](https://quartz.jz
 
 ## Writing
 
-Notes live in `content/` as Markdown (an Obsidian vault can point here).
+The notes live in an Obsidian vault at `~/Documents/OpenResearch`, outside this repo. To publish:
 
-- One folder per project under `content/projects/`, with `index.md`, `log.md` and `results.md`. Copy `content/projects/example-project/` to start one.
-- `content/private/` and `content/templates/` are never published. `private/` is also git-ignored.
+```
+./scripts/sync-vault.sh   # copies the vault into content/
+git add -A && git commit -m "Update notes" && git push
+```
+
+The script skips `.obsidian/`, `private/` and `templates/` folders and empty notes. It publishes `0.1 Welcome.md` as the home page, unless the vault has its own `index.md`. Set `VAULT=...` or `HOME_NOTE=...` to change either. Do not edit `content/` by hand, since the next sync overwrites it.
 
 ## Preview locally
 
